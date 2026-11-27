@@ -1,0 +1,15 @@
+# datos del curso: no se redistribuyen
+Datos/
+*.set
+*.fdt
+
+# salidas y cachés que generan los notebooks
+resultados/
+
+# entorno
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
